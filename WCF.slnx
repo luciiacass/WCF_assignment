@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CalculatorClient/CalculatorClient.csproj" Id="a86bb913-a4c5-4130-b27d-eb9d013ecf5b" />
+  <Project Path="CalculatorService/CalculatorService.csproj" Id="00291efe-15cb-426b-b559-e88110e62909" />
+</Solution>

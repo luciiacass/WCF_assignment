@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "CalculatorService\\CalculatorService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CalculatorClient\\CalculatorClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

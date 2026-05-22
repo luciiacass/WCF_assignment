@@ -1,0 +1,11 @@
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\bin\Debug\CalculatorClient.exe.config
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\bin\Debug\CalculatorClient.exe
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\bin\Debug\CalculatorClient.pdb
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\bin\Debug\CalculatorService.exe
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\bin\Debug\CalculatorService.exe.config
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\obj\Debug\CalculatorClient.csproj.AssemblyReference.cache
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\obj\Debug\CalculatorClient.csproj.CoreCompileInputs.cache
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\obj\Debug\Calculat.C5BD52FA.Up2Date
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\obj\Debug\CalculatorClient.exe
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\obj\Debug\CalculatorClient.pdb
+C:\Users\luuca\Desktop\UJA\ERASMUS\CUATRI2\distributed systems\WCF\WCF\CalculatorClient\bin\Debug\CalculatorService.pdb
